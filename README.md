@@ -11,7 +11,7 @@
 
 This package provides a model of a Stewart platform (parallel robot) with the parameters listed below.
 
-This Stewart platform is based on a robot at the MoCAR laboratory, [HUST](https://hust.edu.vn), developed by [Duc Cuong Vu](https://github.com/duccuongvu) and [Viet Khanh Nguyen](https://github.com/vietkhanh-nguyen).
+This Stewart platform is developed by [Duc Cuong Vu](https://github.com/duccuongvu) and [Viet Khanh Nguyen](https://github.com/vietkhanh-nguyen).
 
 ## Geometry
 ### Base anchor points `B` (fixed frame)
