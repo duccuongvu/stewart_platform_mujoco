@@ -39,9 +39,7 @@ This Stewart platform is based on a robot at the MoCAR laboratory, [HUST](https:
 
 ## License
 
-This model is released under an [MIT License](LICENSE). The meshes are
-simple primitive geometry (spheres and capsules) authored for this model, so no
-third-party license applies.
+This model is released under an [MIT License](LICENSE).
 
 ## Changelog
 
