@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > Requires MuJoCo 2.2.2 or later.
 
-<p float="center">
+<p align="center">
   <img src="stewart_platform.png" width="400">
 </p>
 
